@@ -1,1 +1,8 @@
-
+__pycache__/
+*.py[cod]
+*.zip
+dataset/
+models/
+outputs/
+.DS_Store
+Thumbs.db
